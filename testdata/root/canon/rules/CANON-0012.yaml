@@ -1,0 +1,10 @@
+schema: canon/v1
+id: rule:CANON-0012
+kind: rule
+title: "Always escalate"
+applies_to:
+  kinds: [site, host, container, rule]
+  actions: [container.create, container.change, container.delete, rule.change]
+approval:
+  rule.change: operator
+why: "Irreversible work goes to the operator."

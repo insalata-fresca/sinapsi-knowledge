@@ -1,0 +1,5 @@
+schema: canon/v1
+id: host:example-hypervisor
+kind: host
+site: site:primary
+purpose: "The Primary Proxmox host"

@@ -1,0 +1,23 @@
+all:
+  children:
+    primary:
+      vars:
+        site: primary
+      children:
+        primary_proxmox:
+          hosts:
+            example-hypervisor:
+              ansible_host: 192.0.2.10
+        primary_lxcs:
+          hosts:
+            example-service:
+              ansible_host: 192.0.2.61
+              ctid: 9601
+        primary_lxcs_unmanaged:
+          hosts:
+            example:
+              ansible_host: 192.0.2.62
+              ctid: 602
+    secondary-site:
+      vars:
+        site: secondary-site

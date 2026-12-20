@@ -1,0 +1,7 @@
+/sinapsi-knowledge
+/bin/
+*.test
+*.out
+.env
+.idea/
+.vscode/

@@ -1,0 +1,15 @@
+schema: canon/v1
+id: rule:CANON-0001
+kind: rule
+title: "Secondary-site is do not modify existing config"
+applies_to:
+  kinds: [site, host, container]
+  site: site:secondary-site
+  actions: [container.change, container.delete]
+enforced_by:
+  - { control: ctl:tier4-block, extent: partial }
+approval:
+  container.change: operator
+  container.delete: operator
+why: "Real people depend on the Secondary-site network."
+notes: "long provenance"

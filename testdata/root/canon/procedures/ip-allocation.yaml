@@ -1,0 +1,5 @@
+schema: canon/v1
+id: proc:ip-allocation
+kind: procedure
+title: "Allocate an IP"
+covers: [address.allocate]

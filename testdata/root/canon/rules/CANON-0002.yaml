@@ -1,0 +1,9 @@
+schema: canon/v1
+id: rule:CANON-0002
+kind: rule
+title: "Snapshot before any risky change"
+applies_to:
+  kinds: [host, container]
+  actions: [container.create, container.change]
+enforced_by: []
+why: "A snapshot is the rollback."

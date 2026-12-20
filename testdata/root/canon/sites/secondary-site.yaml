@@ -1,0 +1,5 @@
+schema: canon/v1
+id: site:secondary-site
+kind: site
+title: Secondary-site
+purpose: "Rental site"

@@ -1,0 +1,12 @@
+{
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: ["config:recommended"],
+  // Containerfile FROM lines are digest-pinned; Renovate bumps tag and digest together.
+  pinDigests: true,
+  // Go modules + the Containerfile (managerFilePatterns default covers Containerfile).
+  enabledManagers: ["gomod", "dockerfile"],
+  postUpdateOptions: ["gomodTidy"],
+  packageRules: [
+    { matchManagers: ["gomod"], matchUpdateTypes: ["minor", "patch"], groupName: "go modules" },
+  ],
+}

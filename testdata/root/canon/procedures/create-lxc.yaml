@@ -1,0 +1,7 @@
+schema: canon/v1
+id: proc:create-lxc
+kind: procedure
+title: "Create a new LXC container"
+covers: [container.create]
+requires: [proc:ip-allocation]
+implements: [rule:CANON-0002]

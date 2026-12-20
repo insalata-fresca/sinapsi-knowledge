@@ -1,0 +1,5 @@
+schema: canon/v1
+id: ctl:tier4-block
+kind: control
+title: "tier4-block hook"
+mechanism: "PreToolUse hook refusing Secondary-site destroys"

@@ -1,0 +1,5 @@
+schema: canon/v1
+id: site:primary
+kind: site
+title: Primary
+purpose: "Primary residence"

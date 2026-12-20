@@ -1,0 +1,6 @@
+schema: canon/v1
+id: ct:9601
+kind: container
+site: site:primary
+purpose: "Brain: the Claude session service"
+notes: "CT9601-example-service"
